@@ -1,0 +1,42 @@
+# VScode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Directory
+Log/*
+Data/*
+.idea/*
+Weight/*
+Result/*
+
+# File
+*.pth
+*.txt
+
+# JupyterNotebooks
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# PyCharm
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Package
+*.tar.bz2
+*.tar
+*.zip
+*.7z
